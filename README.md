@@ -4,7 +4,7 @@ A full-stack application that analyzes parental life-factor contributions and ge
 
 The platform consists of:
 
-* **Frontend:** React + Tailwind CSS Dashboard
+* **Frontend:** React + Dashboard
 * **Backend:** FastAPI REST API
 * **Reporting:** Dynamic PDF Report Generation
 * **Visualization:** Bar Charts and Pie Charts
@@ -28,22 +28,6 @@ The system allows users to:
 
 # Key Features
 
-## Frontend Features
-
-* Built with React and Tailwind CSS
-* Clean and responsive dashboard
-* Excel file upload interface
-* Birth date selection and generation workflow
-* Dynamic API integration with FastAPI backend
-* Interactive Mother vs Father comparison charts
-* Factor-wise contribution table
-* Summary statistics display
-* PDF report download
-* Mobile and desktop friendly UI
-
-⭐ **Bonus:** Includes a simple React dashboard that allows users to input a birth date, call backend endpoints, and dynamically display generated charts and analysis results.
-
----
 
 ## Backend Features
 
@@ -64,7 +48,6 @@ The system allows users to:
 ## Frontend
 
 * React
-* Tailwind CSS
 * Axios
 * Recharts
 * React Hooks
@@ -97,63 +80,8 @@ The analysis is performed across the following seven factors:
 
 ---
 
-# Frontend Setup
-
-## Prerequisites
-
-* Node.js 18+
-* npm
-
-## Installation
-
-```bash
-cd frontend
-
-npm install
-```
-
-## Run Development Server
-
-```bash
-npm run dev
-```
-
-or
-
-```bash
-npm start
-```
-
-Application will be available at:
-
-```text
-http://localhost:3000
-```
-
----
-
-## Frontend Configuration
-
-Configure the backend API URL:
-
-```javascript
-export const API_BASE = "http://localhost:8000";
-```
-
-For production:
-
-```javascript
-export const API_BASE = "https://your-api-domain.com";
-```
-
----
-
 # Backend Setup
 
-## Prerequisites
-
-* Python 3.10+
-* pip
 
 ## Installation
 
@@ -466,21 +394,3 @@ Swagger:  http://localhost:8000/docs
 
 ---
 
-# Future Enhancements
-
-* User Authentication
-* Report History
-* Export to Excel
-* Multi-language Support
-* Cloud Storage Integration
-* AI-generated Insights
-* Advanced Analytics Dashboard
-* Role-Based Access Control
-
----
-
-# License
-
-Private/Internal Project
-
-Copyright © Parental Legacy Analysis Platform.
