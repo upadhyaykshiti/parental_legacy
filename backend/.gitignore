@@ -1,5 +1,9 @@
-node_modules/
-build/
+venv/
+__pycache__/
+*.pyc
 .env
-.env.local
-.DS_Store
+reports/
+uploads/
+node_modules/
+dist/
+build/
