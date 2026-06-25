@@ -1,0 +1,63 @@
+.wrap {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--r);
+  padding: 20px 22px;
+  overflow-x: auto;
+}
+
+.title {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  margin-bottom: 14px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.table th {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--muted);
+  text-align: left;
+  padding: 6px 10px;
+  border-bottom: 1px solid var(--border);
+  font-weight: 500;
+}
+
+.table td {
+  padding: 9px 10px;
+  border-bottom: 1px solid rgba(44,36,80,0.5);
+  font-family: "JetBrains Mono", monospace;
+}
+
+.table tr:last-child td { border-bottom: none; }
+
+.factorName {
+  font-family: "Inter", sans-serif !important;
+  font-size: 11px;
+  color: var(--text);
+}
+
+.mother { color: var(--mother); }
+.father { color: var(--father); }
+.total  { color: var(--muted); }
+
+.pill {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 600;
+  font-family: "Inter", sans-serif;
+}
+
+.pillMother { background: rgba(212,83,126,0.15); color: var(--mother); }
+.pillFather { background: rgba(55,138,221,0.15);  color: var(--father); }

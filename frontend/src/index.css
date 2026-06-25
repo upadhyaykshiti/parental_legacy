@@ -1,0 +1,24 @@
+:root {
+  --bg:       #0F0C1E;
+  --surface:  #17132B;
+  --card:     #1E1935;
+  --border:   #2C2450;
+  --mother:   #D4537E;
+  --father:   #378ADD;
+  --accent:   #7F77DD;
+  --gold:     #FAC775;
+  --text:     #EDE8F8;
+  --muted:    #7B6FA0;
+  --r:        10px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}

@@ -1,0 +1,83 @@
+.root {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 28px 20px 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Header */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 18px 22px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--r);
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+.logo {
+  width: 36px; height: 36px;
+  border-radius: 50%;
+  background: conic-gradient(from 0deg, var(--mother), var(--accent), var(--father), var(--mother));
+  display: flex; align-items: center; justify-content: center;
+  font-size: 17px;
+  animation: spin 14s linear infinite;
+  flex-shrink: 0;
+}
+
+.heading {
+  font-size: 17px;
+  font-weight: 600;
+  background: linear-gradient(90deg, var(--mother), var(--accent), var(--father));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.sub {
+  font-size: 11px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+/* Input card */
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--r);
+  padding: 20px 22px;
+}
+
+.error {
+  color: #f87171;
+  font-size: 12px;
+  margin-top: 10px;
+}
+
+/* Charts row */
+.charts {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 14px;
+}
+
+/* Empty state */
+.empty {
+  text-align: center;
+  padding: 56px 20px;
+  color: var(--muted);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.emptyIcon { font-size: 36px; }
+
+@media (max-width: 700px) {
+  .charts { grid-template-columns: 1fr; }
+}
